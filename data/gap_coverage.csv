@@ -1,0 +1,4 @@
+date,chunks,expected_chunks,zip_bytes,status,first_time,last_time,coverage_fraction,partial
+20221110,88,96,6837724,ok,0,234500,0.9166666666666666,True
+20230323,37,96,6958460,ok,130000,234500,0.3854166666666667,True
+20250614,72,96,4554507,ok,0,174500,0.75,True

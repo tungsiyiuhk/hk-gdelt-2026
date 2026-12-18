@@ -1,0 +1,139 @@
+{
+  "files_daily": 3621,
+  "raw_rows": 1090226,
+  "raw_unique_ids": 1090226,
+  "raw_duplicate_ids": 0,
+  "rows_in_date_range": 1085778,
+  "duplicate_ids_in_range": 0,
+  "events_after_dedupe": 1085778,
+  "date_min": "2017-01-01",
+  "date_max": "2026-12-17",
+  "report_date_min": "2017-01-01",
+  "report_date_max": "2026-12-17",
+  "flag_counts": {
+    "action_geo_hk": 831763,
+    "actor_geo_hk": 887033,
+    "actor_country_hk": 26426,
+    "name_hk": 613258,
+    "hk_related": 1085771
+  },
+  "quad_counts": {
+    "1": 639134,
+    "2": 126618,
+    "3": 173943,
+    "4": 146083
+  },
+  "year_counts": {
+    "2017": 123634,
+    "2018": 110862,
+    "2019": 251997,
+    "2020": 175888,
+    "2021": 97330,
+    "2022": 67949,
+    "2023": 82382,
+    "2024": 73054,
+    "2025": 57913,
+    "2026": 44769
+  },
+  "completeness": {
+    "Actor1CountryCode": 0.44861380503196785,
+    "Actor2CountryCode": 0.35850790861483656,
+    "AvgTone": 1.0,
+    "SOURCEURL": 1.0,
+    "EventRootCode": 1.0,
+    "ActionGeo_CountryCode": 0.9925666204325377,
+    "ActionGeo_FullName": 0.9925509634566182,
+    "NumArticles": 1.0
+  },
+  "lag_days": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    365.0
+  ],
+  "source_domains_top": [
+    [
+      "scmp.com",
+      58502
+    ],
+    [
+      "thestandard.com.hk",
+      36004
+    ],
+    [
+      "msn.com",
+      29668
+    ],
+    [
+      "theepochtimes.com",
+      15916
+    ],
+    [
+      "reuters.com",
+      10904
+    ],
+    [
+      "dailymail.co.uk",
+      10902
+    ],
+    [
+      "hongkongfp.com",
+      10564
+    ],
+    [
+      "thestar.com.my",
+      10425
+    ],
+    [
+      "ejinsight.com",
+      9430
+    ],
+    [
+      "straitstimes.com",
+      8470
+    ],
+    [
+      "taipeitimes.com",
+      8261
+    ],
+    [
+      "7thspace.com",
+      8227
+    ],
+    [
+      "globalsecurity.org",
+      7610
+    ],
+    [
+      "news.yahoo.com",
+      7154
+    ],
+    [
+      "nytimes.com",
+      6822
+    ],
+    [
+      "globaltimes.cn",
+      6661
+    ],
+    [
+      "theguardian.com",
+      6632
+    ],
+    [
+      "rfa.org",
+      6581
+    ],
+    [
+      "4-traders.com",
+      5819
+    ],
+    [
+      "manilatimes.net",
+      5761
+    ]
+  ],
+  "source_domains_n": 14423
+}

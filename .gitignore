@@ -1,0 +1,37 @@
+# Python environments / caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs / temporary output
+*.log
+*.out
+*.err
+
+# GDELT raw downloads (large; recreated by scripts/fetch_gdelt.py and fetch_gap.py)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.torrent
+data/tmp/
+data/daily/
+data/stats/
+data/raw/
+data/gap/
+
+# Third-party JS library; report loads Plotly from CDN
+report/plotly.min.js
+node_modules/

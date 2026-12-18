@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">{{ eyebrow }}</div>
+    <h1>{{ title }}</h1>
+    <p class="subtitle">{{ subtitle }}</p>
+    <div class="meta">{{ meta_html | safe }}</div>
+    <div class="kpis">{{ kpis_html | safe }}</div>
+  </div>
+</header>
+<nav class="nav">
+  <div class="wrap">
+    <span class="brand">HK × GDELT</span>
+    <a href="#tldr">摘要</a>
+    <a href="#method">點樣做</a>
+    <a href="#trend">十年趨勢</a>
+    <a href="#who">邊個講</a>
+    <a href="#what">講啲咩</a>
+    <a href="#sources">消息來源</a>
+    <a href="#attention">有幾受注目</a>
+    <a href="#where">香港入面</a>
+    <a href="#quality">數據質素</a>
+    <a href="#next">下一步</a>
+    <a href="#appendix">附錄</a>
+  </div>
+</nav>
+<main class="wrap">
+{{ content_html | safe }}
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <h4>關於呢份報告</h4>
+      <p>{{ footer_note }}</p>
+      <p>數據來源：<a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">GDELT Project</a>（GDELT 1.0 Event Database 每日檔案；缺口以 GDELT 2.0 15 分鐘檔案補齊）。原創分析、程式碼同圖表由 AI agent（DeepSeek Harness）用 Python + DuckDB + Plotly 產生。報告內所有事件數字都係由原始事件檔即時計算，唔係人手估算。</p>
+    </div>
+    <div>
+      <h4>檔案</h4>
+      <p><a href="../data/hk_gdelt_events.parquet">事件資料集（Parquet）</a><br>
+      <a href="../data/daily_stats.csv">每日統計</a><br>
+      <a href="../scripts/build_dataset.py">建檔腳本</a><br>
+      <a href="../README.md">README / 重現方法</a></p>
+      <p class="toplink"><a href="#top">返到頂 ▲</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,514 @@
+{
+  "n_events": 1085778,
+  "date_min": "2017-01-01",
+  "date_max": "2026-12-17",
+  "report_date_min": "2017-01-01",
+  "report_date_max": "2026-12-17",
+  "n_unique_ids": 1085778,
+  "coverage": {
+    "days": 3638,
+    "days_with_data": 3621,
+    "days_missing": 17,
+    "days_partial": 3,
+    "full_equivalent_days": 3620.052083333333,
+    "missing_dates": [
+      "2025-06-15",
+      "2025-06-16",
+      "2025-06-17",
+      "2025-06-18",
+      "2025-06-19",
+      "2025-06-20",
+      "2025-06-21",
+      "2025-06-22",
+      "2025-06-23",
+      "2025-06-24",
+      "2025-06-25",
+      "2025-06-26",
+      "2025-06-27",
+      "2025-06-28",
+      "2025-06-29",
+      "2025-06-30",
+      "2025-07-01"
+    ],
+    "partial_dates": [
+      "2022-11-10",
+      "2023-03-23",
+      "2025-06-14"
+    ],
+    "files": 3621,
+    "zip_bytes": 30996923564,
+    "md5_ok_counts": {
+      "1": 3621
+    },
+    "bad_rows": 0
+  },
+  "quad_counts": {
+    "1": 639134,
+    "2": 126618,
+    "3": 173943,
+    "4": 146083
+  },
+  "year_counts": {
+    "2017": 123634,
+    "2018": 110862,
+    "2019": 251997,
+    "2020": 175888,
+    "2021": 97330,
+    "2022": 67949,
+    "2023": 82382,
+    "2024": 73054,
+    "2025": 57913,
+    "2026": 44769
+  },
+  "tone_mean": -2.356319674773602,
+  "tone_median": -2.48811853508527,
+  "action_hk_share": 0.7660525448111861,
+  "source_hk_share": 0.03966807031270183,
+  "top_sources": [
+    {
+      "source_domain": "scmp.com",
+      "events": 58502,
+      "avg_tone": -1.998693111612056
+    },
+    {
+      "source_domain": "thestandard.com.hk",
+      "events": 36004,
+      "avg_tone": -2.2336063404942
+    },
+    {
+      "source_domain": "msn.com",
+      "events": 29668,
+      "avg_tone": -3.4214185723098383
+    },
+    {
+      "source_domain": "theepochtimes.com",
+      "events": 15916,
+      "avg_tone": -4.169248412960381
+    },
+    {
+      "source_domain": "reuters.com",
+      "events": 10904,
+      "avg_tone": -3.652586844698807
+    },
+    {
+      "source_domain": "dailymail.co.uk",
+      "events": 10902,
+      "avg_tone": -4.357609356238771
+    },
+    {
+      "source_domain": "hongkongfp.com",
+      "events": 10564,
+      "avg_tone": -3.638001613025365
+    },
+    {
+      "source_domain": "thestar.com.my",
+      "events": 10425,
+      "avg_tone": -2.384548631306522
+    },
+    {
+      "source_domain": "ejinsight.com",
+      "events": 9430,
+      "avg_tone": -2.7586504690789586
+    },
+    {
+      "source_domain": "straitstimes.com",
+      "events": 8470,
+      "avg_tone": -3.5907306044478116
+    },
+    {
+      "source_domain": "taipeitimes.com",
+      "events": 8261,
+      "avg_tone": -3.2794614592351037
+    },
+    {
+      "source_domain": "7thspace.com",
+      "events": 8227,
+      "avg_tone": 0.8449861194923943
+    },
+    {
+      "source_domain": "globalsecurity.org",
+      "events": 7610,
+      "avg_tone": -4.525810508089542
+    },
+    {
+      "source_domain": "news.yahoo.com",
+      "events": 7154,
+      "avg_tone": -4.093104791577012
+    },
+    {
+      "source_domain": "nytimes.com",
+      "events": 6822,
+      "avg_tone": -4.310547237226921
+    },
+    {
+      "source_domain": "globaltimes.cn",
+      "events": 6661,
+      "avg_tone": -2.4653785736782803
+    },
+    {
+      "source_domain": "theguardian.com",
+      "events": 6632,
+      "avg_tone": -4.343505328060491
+    },
+    {
+      "source_domain": "rfa.org",
+      "events": 6581,
+      "avg_tone": -4.410769756787719
+    },
+    {
+      "source_domain": "4-traders.com",
+      "events": 5819,
+      "avg_tone": 0.927994908452761
+    },
+    {
+      "source_domain": "manilatimes.net",
+      "events": 5761,
+      "avg_tone": 1.439020947215002
+    }
+  ],
+  "top_actor_countries": [
+    {
+      "country": "CHN",
+      "events": 312647,
+      "label": "中國"
+    },
+    {
+      "country": "USA",
+      "events": 113389,
+      "label": "美國"
+    },
+    {
+      "country": "GBR",
+      "events": 74974,
+      "label": "英國"
+    },
+    {
+      "country": "TWN",
+      "events": 27471,
+      "label": "台灣"
+    },
+    {
+      "country": "HKG",
+      "events": 26426,
+      "label": "香港"
+    },
+    {
+      "country": "AUS",
+      "events": 26201,
+      "label": "澳洲"
+    },
+    {
+      "country": "JPN",
+      "events": 19549,
+      "label": "日本"
+    },
+    {
+      "country": "SGP",
+      "events": 18997,
+      "label": "新加坡"
+    },
+    {
+      "country": "CAN",
+      "events": 18071,
+      "label": "加拿大"
+    },
+    {
+      "country": "PHL",
+      "events": 14125,
+      "label": "菲律賓"
+    },
+    {
+      "country": "EUR",
+      "events": 10981,
+      "label": "歐洲"
+    },
+    {
+      "country": "THA",
+      "events": 9401,
+      "label": "泰國"
+    },
+    {
+      "country": "FRA",
+      "events": 9238,
+      "label": "法國"
+    },
+    {
+      "country": "MYS",
+      "events": 8362,
+      "label": "馬來西亞"
+    },
+    {
+      "country": "KOR",
+      "events": 7886,
+      "label": "韓國"
+    },
+    {
+      "country": "DEU",
+      "events": 7543,
+      "label": "德國"
+    },
+    {
+      "country": "VNM",
+      "events": 6625,
+      "label": "越南"
+    },
+    {
+      "country": "RUS",
+      "events": 6358,
+      "label": "俄羅斯"
+    },
+    {
+      "country": "IDN",
+      "events": 6135,
+      "label": "印尼"
+    },
+    {
+      "country": "CHE",
+      "events": 5908,
+      "label": "瑞士"
+    }
+  ],
+  "top_codes": [
+    {
+      "root_code": "04",
+      "events": 266997,
+      "avg_tone": -1.1549862875737615,
+      "label": "磋商"
+    },
+    {
+      "root_code": "01",
+      "events": 147459,
+      "avg_tone": -2.4429920075656675,
+      "label": "公開聲明"
+    },
+    {
+      "root_code": "17",
+      "events": 80978,
+      "avg_tone": -5.133449580707538,
+      "label": "脅迫"
+    },
+    {
+      "root_code": "02",
+      "events": 79369,
+      "avg_tone": -2.409674102125525,
+      "label": "呼籲"
+    },
+    {
+      "root_code": "11",
+      "events": 78042,
+      "avg_tone": -3.4132535385956957,
+      "label": "不贊成"
+    },
+    {
+      "root_code": "05",
+      "events": 77750,
+      "avg_tone": -0.47715522524988296,
+      "label": "外交合作"
+    },
+    {
+      "root_code": "03",
+      "events": 67559,
+      "avg_tone": -0.38605028468231656,
+      "label": "表達合作意圖"
+    },
+    {
+      "root_code": "08",
+      "events": 49056,
+      "avg_tone": -2.8856858255816373,
+      "label": "讓步"
+    },
+    {
+      "root_code": "19",
+      "events": 37085,
+      "avg_tone": -4.690721641407686,
+      "label": "戰鬥"
+    },
+    {
+      "root_code": "14",
+      "events": 34277,
+      "avg_tone": -5.431598321024434,
+      "label": "抗議"
+    },
+    {
+      "root_code": "07",
+      "events": 31694,
+      "avg_tone": -0.6232798168391742,
+      "label": "提供援助"
+    },
+    {
+      "root_code": "12",
+      "events": 27591,
+      "avg_tone": -3.4297178641503563,
+      "label": "拒絕"
+    },
+    {
+      "root_code": "06",
+      "events": 27521,
+      "avg_tone": -0.7036793215752418,
+      "label": "物質合作"
+    },
+    {
+      "root_code": "13",
+      "events": 19307,
+      "avg_tone": -4.35916232616129,
+      "label": "威脅"
+    },
+    {
+      "root_code": "09",
+      "events": 18347,
+      "avg_tone": -2.7006598670398163,
+      "label": "調查"
+    },
+    {
+      "root_code": "16",
+      "events": 15841,
+      "avg_tone": -4.161782463251146,
+      "label": "減少關係"
+    },
+    {
+      "root_code": "10",
+      "events": 14726,
+      "avg_tone": -3.6550377867534545,
+      "label": "要求"
+    },
+    {
+      "root_code": "18",
+      "events": 9158,
+      "avg_tone": -5.818807914967865,
+      "label": "攻擊"
+    },
+    {
+      "root_code": "15",
+      "events": 2725,
+      "avg_tone": -3.620652854929735,
+      "label": "展示武力"
+    },
+    {
+      "root_code": "20",
+      "events": 296,
+      "avg_tone": -4.23243492039771,
+      "label": "大規模暴力"
+    }
+  ],
+  "top_days_by_events": [
+    {
+      "date": "2019-08-13 00:00:00",
+      "events": 3102,
+      "articles": 81121.0,
+      "avg_tone": -6.6469055181008905
+    },
+    {
+      "date": "2019-08-14 00:00:00",
+      "events": 2943,
+      "articles": 58289.0,
+      "avg_tone": -6.41513955195835
+    },
+    {
+      "date": "2020-07-01 00:00:00",
+      "events": 2664,
+      "articles": 42044.0,
+      "avg_tone": -4.150430705316271
+    },
+    {
+      "date": "2020-05-28 00:00:00",
+      "events": 2477,
+      "articles": 37406.0,
+      "avg_tone": -2.98464445961626
+    },
+    {
+      "date": "2019-10-01 00:00:00",
+      "events": 2396,
+      "articles": 74831.0,
+      "avg_tone": -5.421480802258533
+    },
+    {
+      "date": "2019-11-18 00:00:00",
+      "events": 2386,
+      "articles": 90506.0,
+      "avg_tone": -6.6769803534774415
+    },
+    {
+      "date": "2019-08-15 00:00:00",
+      "events": 2291,
+      "articles": 31927.0,
+      "avg_tone": -5.1237936849978345
+    },
+    {
+      "date": "2019-08-12 00:00:00",
+      "events": 2275,
+      "articles": 70706.0,
+      "avg_tone": -6.794842846325322
+    },
+    {
+      "date": "2020-07-02 00:00:00",
+      "events": 2256,
+      "articles": 30337.0,
+      "avg_tone": -3.933465802258893
+    },
+    {
+      "date": "2019-11-19 00:00:00",
+      "events": 2240,
+      "articles": 55371.0,
+      "avg_tone": -5.95778667848193
+    },
+    {
+      "date": "2019-11-20 00:00:00",
+      "events": 2206,
+      "articles": 41292.0,
+      "avg_tone": -5.26526929258554
+    },
+    {
+      "date": "2019-08-16 00:00:00",
+      "events": 2137,
+      "articles": 26336.0,
+      "avg_tone": -4.423878158504763
+    },
+    {
+      "date": "2019-08-21 00:00:00",
+      "events": 2059,
+      "articles": 28064.0,
+      "avg_tone": -4.577447780507191
+    },
+    {
+      "date": "2019-08-19 00:00:00",
+      "events": 2031,
+      "articles": 28052.0,
+      "avg_tone": -4.124384096690296
+    },
+    {
+      "date": "2019-09-04 00:00:00",
+      "events": 2026,
+      "articles": 38790.0,
+      "avg_tone": -6.261959688031405
+    }
+  ],
+  "gap_coverage": [
+    {
+      "date": 20221110,
+      "chunks": 88,
+      "expected_chunks": 96,
+      "zip_bytes": 6837724,
+      "status": "ok",
+      "first_time": 0,
+      "last_time": 234500
+    },
+    {
+      "date": 20230323,
+      "chunks": 37,
+      "expected_chunks": 96,
+      "zip_bytes": 6958460,
+      "status": "ok",
+      "first_time": 130000,
+      "last_time": 234500
+    },
+    {
+      "date": 20250614,
+      "chunks": 72,
+      "expected_chunks": 96,
+      "zip_bytes": 4554507,
+      "status": "ok",
+      "first_time": 0,
+      "last_time": 174500
+    }
+  ]
+}
