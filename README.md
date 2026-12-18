@@ -158,6 +158,8 @@ python scripts/build_report.py --analysis data --out report
 
 **原創工作唔包括** GDELT 原始資料、新聞文章、官方新聞稿或其他第三方素材。呢啲內容跟隨原本版權／使用條款，唔會因為本 repo 嘅 CC BY-NC-SA 授權而改變。
 
+GitHub 嘅自動 license 標籤目前冇列出 CC BY-NC-SA 4.0，所以介面可能會顯示「Other」；呢個唔影響授權效力，具法律效力嘅條文係 [`LICENSE`](LICENSE) 嘅標準全文。
+
 ## 引用
 
 如果你用呢個 repo／資料集，請同時引用：
