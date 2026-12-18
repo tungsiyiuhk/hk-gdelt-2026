@@ -301,6 +301,7 @@ def main():
     tpl = env.get_template(os.path.basename(args.template))
     html_out = tpl.render(title=title, description=subtitle, eyebrow=eyebrow, subtitle=subtitle,
                           meta_html=meta_html, kpis_html=kpis_html, content_html=content,
+                          repo_blob=report_sections.REPO_BLOB,
                           footer_note='本報告嘅原創分析、程式碼同圖表由 AI agent（DeepSeek Harness）喺人類指示下生成；GDELT 資料跟隨 GDELT 使用條款；第三方內容跟隨原版權，只作非商業學術分析用途。')
     open(os.path.join(args.out,'index.html'),'w').write(html_out)
     print('wrote', os.path.join(args.out,'index.html'))

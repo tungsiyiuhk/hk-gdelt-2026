@@ -109,15 +109,15 @@
 <div class="table-wrap"><table><thead><tr><th>欄位</th><th class="num">有值比例</th></tr></thead><tbody><tr class=""><td>來源 URL</td><td class="num">100.0%</td></tr><tr class=""><td>事件類型</td><td class="num">100.0%</td></tr><tr class=""><td>平均語調</td><td class="num">100.0%</td></tr><tr class=""><td>行動地點國家</td><td class="num">99.3%</td></tr><tr class=""><td>行動地點名稱</td><td class="num">99.3%</td></tr><tr class=""><td>Actor 1 國家</td><td class="num">44.9%</td></tr><tr class=""><td>Actor 2 國家</td><td class="num">35.9%</td></tr><tr class=""><td>文章數</td><td class="num">100.0%</td></tr></tbody></table></div>
 <p>時間滯後嘅圖顯示：大部分事件係同日或幾日內被加入資料庫，但有少部分係一年後才加入（GDELT 1.0 每日檔會包含延後事件）。呢個係我用 SQLDATE 做趨勢時要留意嘅地方。另外，2025-06-15 至 07-01 嘅 17 日完全缺失，係 GDELT 1.0 同 2.0 都冇檔；呢段時間嘅月度數字會偏低。</p>
 <div class="callout"><p><b>研究限制：</b>(1) GDELT 係自動事件抽取，會有分類同地理編碼錯誤；(2) 事件係新聞報導嘅 mention，唔係實際事件數；(3) 來源網域只係每條事件嘅其中一篇報導；(4) 好多事件冇行為者國家編碼；(5) 2025 年 6–7 月有 17 日缺失；(6) 2026 年數據截至 12 月 17 日，最近事件可能未完整入庫。</p></div></section><section id="next"><h2><span class="kicker">NEXT</span>下一步：由十年紀錄到持續監察</h2><p class="lead">呢個 pipeline 可以重複使用：把日期清單更新到最新，就可以變成香港國際新聞曝光嘅 live monitor；亦可以加入 GDELT GKG 嘅 themes／entities，做 topic-level 分析。</p>
-<div class="callout green"><p><b>版權：</b>原創分析、程式碼、文件、圖表以 CC BY-NC-SA 4.0 授權；GDELT 資料跟隨 GDELT 嘅使用條款；引用嘅第三方內容跟隨原版權，只作非商業學術分析用途。詳見 <a href="../NOTICE.md">NOTICE</a> 同 <a href="../README.md">README</a>。</p></div></section><section id="appendix"><h2><span class="kicker">APPENDIX</span>檔案、名詞同重現方法</h2><div class="filedl">
-<a href="../data/hk_gdelt_events.parquet"><b>事件資料集</b><span>hk_gdelt_events.parquet · 1,085,778 條香港相關事件</span></a>
-<a href="../data/daily_stats.csv"><b>每日統計</b><span>daily_stats.csv · 3,621 日下載／覆蓋紀錄</span></a>
-<a href="../data/top_days_by_events.csv"><b>最高事件量日子</b><span>top_days_by_events.csv</span></a>
-<a href="../data/summary.json"><b>摘要數字</b><span>summary.json · 全部圖表背後嘅數字</span></a>
-<a href="../scripts/fetch_gdelt.py"><b>資料下載／過濾</b><span>fetch_gdelt.py + filter2.awk</span></a>
-<a href="../scripts/build_dataset.py"><b>建檔腳本</b><span>build_dataset.py · DuckDB</span></a>
-<a href="../scripts/build_report.py"><b>報告生成</b><span>build_report.py + report_sections.py</span></a>
-<a href="../README.md"><b>README / 重現方法</b><span>如何由零開始重建</span></a>
+<div class="callout green"><p><b>版權：</b>原創分析、程式碼、文件、圖表以 CC BY-NC-SA 4.0 授權；GDELT 資料跟隨 GDELT 嘅使用條款；引用嘅第三方內容跟隨原版權，只作非商業學術分析用途。詳見 <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/NOTICE.md">NOTICE</a> 同 <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/README.md">README</a>。</p></div></section><section id="appendix"><h2><span class="kicker">APPENDIX</span>檔案、名詞同重現方法</h2><div class="filedl">
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/hk_gdelt_events.parquet"><b>事件資料集</b><span>hk_gdelt_events.parquet · 1,085,778 條香港相關事件</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/daily_stats.csv"><b>每日統計</b><span>daily_stats.csv · 3,621 日下載／覆蓋紀錄</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/top_days_by_events.csv"><b>最高事件量日子</b><span>top_days_by_events.csv</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/summary.json"><b>摘要數字</b><span>summary.json · 全部圖表背後嘅數字</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/scripts/fetch_gdelt.py"><b>資料下載／過濾</b><span>fetch_gdelt.py + filter2.awk</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/scripts/build_dataset.py"><b>建檔腳本</b><span>build_dataset.py · DuckDB</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/scripts/build_report.py"><b>報告生成</b><span>build_report.py + report_sections.py</span></a>
+<a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/README.md"><b>README / 重現方法</b><span>如何由零開始重建</span></a>
 </div>
 <h3>主要欄位</h3>
 <div class="table-wrap"><table><thead><tr><th>欄位</th><th>意思</th></tr></thead><tbody><tr class=""><td>GLOBALEVENTID</td><td>GDELT 事件唯一 ID</td></tr><tr class=""><td>SQLDATE</td><td>事件日期（YYYYMMDD）</td></tr><tr class=""><td>Actor1CountryCode / Actor2CountryCode</td><td>行為者國家代碼（CAMEO；香港=HKG）</td></tr><tr class=""><td>Actor1Geo_CountryCode / Actor2Geo_CountryCode</td><td>行為者地理位置國家（香港=HK）</td></tr><tr class=""><td>EventRootCode</td><td>CAMEO 事件類型（01–20）</td></tr><tr class=""><td>QuadClass</td><td>1=言語合作、2=實質合作、3=言語衝突、4=實質衝突</td></tr><tr class=""><td>AvgTone</td><td>GDELT 平均語調（負數偏負面）</td></tr><tr class=""><td>NumArticles / NumMentions / NumSources</td><td>GDELT 對事件嘅報導強度指標</td></tr><tr class=""><td>ActionGeo_FullName / CountryCode</td><td>行動地點</td></tr><tr class=""><td>SOURCEURL</td><td>其中一篇來源報導</td></tr></tbody></table></div>
@@ -129,7 +129,7 @@
 <li>用 <span class="tag">analyze.py</span> 產生 monthly／yearly／actor／source／attribution 等 CSV。</li>
 <li>用 <span class="tag">build_report.py</span> 產生呢一頁。</li>
 </ol>
-<p class="note">完整代碼、日期清單同 MD5 manifest 都在 <a href="../README.md">README</a>。GDELT 資料來源：<a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">gdeltproject.org</a>。</p></section>
+<p class="note">完整代碼、日期清單同 MD5 manifest 都在 <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/README.md">README</a>。GDELT 資料來源：<a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">gdeltproject.org</a>。</p></section>
 </main>
 <footer class="footer">
   <div class="wrap">
@@ -140,10 +140,10 @@
     </div>
     <div>
       <h4>檔案</h4>
-      <p><a href="../data/hk_gdelt_events.parquet">事件資料集（Parquet）</a><br>
-      <a href="../data/daily_stats.csv">每日統計</a><br>
-      <a href="../scripts/build_dataset.py">建檔腳本</a><br>
-      <a href="../README.md">README / 重現方法</a></p>
+      <p><a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/hk_gdelt_events.parquet">事件資料集（Parquet）</a><br>
+      <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/data/daily_stats.csv">每日統計</a><br>
+      <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/scripts/build_dataset.py">建檔腳本</a><br>
+      <a href="https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main/README.md">README / 重現方法</a></p>
       <p class="toplink"><a href="#top">返到頂 ▲</a></p>
     </div>
   </div>

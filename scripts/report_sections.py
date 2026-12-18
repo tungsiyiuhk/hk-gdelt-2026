@@ -1,6 +1,8 @@
 import html, json, os
 import pandas as pd, numpy as np
 
+REPO_BLOB = 'https://github.com/tungsiyiuhk/hk-gdelt-2026/blob/main'
+
 def esc(x): return html.escape(str(x))
 def num(n): return f"{int(round(n)):,}"
 def pct(x): return f"{x:.1%}"
@@ -250,19 +252,19 @@ def build_sections(d, figs, quality=None):
     # --- NEXT ---
     S.append(section('next','NEXT','下一步：由十年紀錄到持續監察',
         f'''<p class="lead">呢個 pipeline 可以重複使用：把日期清單更新到最新，就可以變成香港國際新聞曝光嘅 live monitor；亦可以加入 GDELT GKG 嘅 themes／entities，做 topic-level 分析。</p>
-<div class="callout green"><p><b>版權：</b>原創分析、程式碼、文件、圖表以 CC BY-NC-SA 4.0 授權；GDELT 資料跟隨 GDELT 嘅使用條款；引用嘅第三方內容跟隨原版權，只作非商業學術分析用途。詳見 <a href="../NOTICE.md">NOTICE</a> 同 <a href="../README.md">README</a>。</p></div>'''))
+<div class="callout green"><p><b>版權：</b>原創分析、程式碼、文件、圖表以 CC BY-NC-SA 4.0 授權；GDELT 資料跟隨 GDELT 嘅使用條款；引用嘅第三方內容跟隨原版權，只作非商業學術分析用途。詳見 <a href="{REPO_BLOB}/NOTICE.md">NOTICE</a> 同 <a href="{REPO_BLOB}/README.md">README</a>。</p></div>'''))
     # --- APPENDIX ---
 
     S.append(section('appendix','APPENDIX','檔案、名詞同重現方法',
         f'''<div class="filedl">
-<a href="../data/hk_gdelt_events.parquet"><b>事件資料集</b><span>hk_gdelt_events.parquet · {num(n_events)} 條香港相關事件</span></a>
-<a href="../data/daily_stats.csv"><b>每日統計</b><span>daily_stats.csv · {cov.get('days_with_data',0):,} 日下載／覆蓋紀錄</span></a>
-<a href="../data/top_days_by_events.csv"><b>最高事件量日子</b><span>top_days_by_events.csv</span></a>
-<a href="../data/summary.json"><b>摘要數字</b><span>summary.json · 全部圖表背後嘅數字</span></a>
-<a href="../scripts/fetch_gdelt.py"><b>資料下載／過濾</b><span>fetch_gdelt.py + filter2.awk</span></a>
-<a href="../scripts/build_dataset.py"><b>建檔腳本</b><span>build_dataset.py · DuckDB</span></a>
-<a href="../scripts/build_report.py"><b>報告生成</b><span>build_report.py + report_sections.py</span></a>
-<a href="../README.md"><b>README / 重現方法</b><span>如何由零開始重建</span></a>
+<a href="{REPO_BLOB}/data/hk_gdelt_events.parquet"><b>事件資料集</b><span>hk_gdelt_events.parquet · {num(n_events)} 條香港相關事件</span></a>
+<a href="{REPO_BLOB}/data/daily_stats.csv"><b>每日統計</b><span>daily_stats.csv · {cov.get('days_with_data',0):,} 日下載／覆蓋紀錄</span></a>
+<a href="{REPO_BLOB}/data/top_days_by_events.csv"><b>最高事件量日子</b><span>top_days_by_events.csv</span></a>
+<a href="{REPO_BLOB}/data/summary.json"><b>摘要數字</b><span>summary.json · 全部圖表背後嘅數字</span></a>
+<a href="{REPO_BLOB}/scripts/fetch_gdelt.py"><b>資料下載／過濾</b><span>fetch_gdelt.py + filter2.awk</span></a>
+<a href="{REPO_BLOB}/scripts/build_dataset.py"><b>建檔腳本</b><span>build_dataset.py · DuckDB</span></a>
+<a href="{REPO_BLOB}/scripts/build_report.py"><b>報告生成</b><span>build_report.py + report_sections.py</span></a>
+<a href="{REPO_BLOB}/README.md"><b>README / 重現方法</b><span>如何由零開始重建</span></a>
 </div>
 <h3>主要欄位</h3>
 {html_table(['欄位','意思'],[
@@ -285,5 +287,5 @@ def build_sections(d, figs, quality=None):
 <li>用 <span class="tag">analyze.py</span> 產生 monthly／yearly／actor／source／attribution 等 CSV。</li>
 <li>用 <span class="tag">build_report.py</span> 產生呢一頁。</li>
 </ol>
-<p class="note">完整代碼、日期清單同 MD5 manifest 都在 <a href="../README.md">README</a>。GDELT 資料來源：<a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">gdeltproject.org</a>。</p>'''))
+<p class="note">完整代碼、日期清單同 MD5 manifest 都在 <a href="{REPO_BLOB}/README.md">README</a>。GDELT 資料來源：<a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">gdeltproject.org</a>。</p>'''))
     return ''.join(S)

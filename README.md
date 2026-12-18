@@ -14,7 +14,8 @@
 
 | 想睇乜 | 去邊 |
 |---|---|
-| 互動報告（HTML，Plotly；瀏覽器打開） | [`report/index.html`](report/index.html) |
+| 互動報告（GitHub Pages；直接打開） | https://tungsiyiuhk.github.io/hk-gdelt-2026/ |
+| 互動報告（repo 內 HTML，Plotly；瀏覽器打開） | [`report/index.html`](report/index.html) |
 | 最終事件資料集（Parquet，1,085,778 條） | [`data/hk_gdelt_events.parquet`](data/hk_gdelt_events.parquet) |
 | 研究動機、完整方法、決策同限制 | [`METHODOLOGY.md`](METHODOLOGY.md) |
 | 欄位字典（58 個 GDELT 欄位 + derived columns） | [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) |
@@ -93,6 +94,14 @@ python scripts/build_report.py --analysis data --out report
 
 `data/` 已經係完整分析輸出（`summary.json`、`quality.json`、所有 CSV）。`report/template.html` 用 CDN 載入 Plotly 4.1.1，所以報告唔需要本地 JS library。
 
+### GitHub Pages
+
+互動報告已經部署到 GitHub Pages：https://tungsiyiuhk.github.io/hk-gdelt-2026/ 。
+
+- Repo 內嘅 `docs` 係一個 relative symlink，指向 `report/`：`docs -> report`。
+- GitHub Pages 嘅 branch 部署唔支援 symlink（官方文件要求改用 GitHub Actions），所以 `.github/workflows/pages.yml` 會將 `report/` 複製成 static artifact 再部署。網站根目錄同 `/docs/` 都會顯示同一份報告。
+- Push 改動到 `report/` 或者手動觸發 workflow，就會重新部署。
+
 ### 由已 commit 嘅資料重跑分析
 
 ```bash
@@ -141,6 +150,8 @@ python scripts/build_report.py --analysis data --out report
 ├── NOTICE.md                 # 第三方版權、GDELT Terms、學術用途聲明
 ├── LICENSE                   # CC BY-NC-SA 4.0（原創工作）
 ├── requirements.txt          # Python 套件（唔係 Python 環境）
+├── .github/workflows/pages.yml # GitHub Pages（Actions）部署
+├── docs -> report            # 報告軟鏈接（docs 指向 report/）
 ├── data/                     # 最終資料集 + 分析輸出 + manifests/sample
 ├── report/                   # 互動報告、CSS、模板、預覽圖（Plotly 由 CDN 載入）
 └── scripts/                  # fetch / filter / build / analyze / report
